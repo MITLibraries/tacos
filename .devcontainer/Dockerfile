@@ -1,3 +1,3 @@
 # Make sure RUBY_VERSION matches the Ruby version in .ruby-version
-ARG RUBY_VERSION=3.4.10@sha256:deffb4e6de73422dfe0b93384f6a82e530040048e2df4256aa0f6b22a4cffdff
+ARG RUBY_VERSION=4.1.0@sha256:f1d6835f473086cc1ac6f4ba9a0eebd7fbf88ddfefdfdc4b593b41ea1075f75d
 FROM ghcr.io/rails/devcontainer/images/ruby:$RUBY_VERSION
